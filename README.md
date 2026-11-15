@@ -16,4 +16,4 @@ I evaluate whether AI chatbots are **safe and genuinely helpful**, especially fo
 
 **Learning in public:** Python · Inspect AI · evaluation methods · statistics
 
-📫 [LinkedIn](https://www.linkedin.com/in/mahmud-isa-a270aa136)
+📫 [LinkedIn](https://www.linkedin.com/in/mahmud-isa-yola-a270aa136)
