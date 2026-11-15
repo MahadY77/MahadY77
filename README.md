@@ -4,7 +4,7 @@ I evaluate whether AI chatbots are **safe and genuinely helpful**, especially fo
 
 **Why:** I once built an AI ordering assistant that passed every test I gave it. Then a real user typed the way he actually talks, and it fell apart. Since then my focus has been simple: **an AI system is not proven because it runs. It is proven when you have measured how it behaves with real people.**
 
-**Background:** Mass Communication graduate. More than a decade in journalism, Hausa translation, fact-checking and editorial review. I've worked with AI since it went public at the end of 2022, and I hold Alison diplomas in AI.
+**Background:** Mass Communication graduate. More than a decade in journalism, Hausa translation, fact-checking and editorial review. I've worked with AI since it went public at the end of 2022, and I hold an Alison diploma in AI fundamentals and have trained in prompt engineering.
 
 **What I work on**
 - 🧪 **AI evaluation:** test design, rubrics, blinded human scoring, honest statistics
