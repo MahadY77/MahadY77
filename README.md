@@ -8,7 +8,7 @@ I test **AI agents for security and safety**, especially when the people (and th
 **Why:** I once built an early chatbot prototype that passed every test I gave it. Then a real user typed the way he actually talks, and it confused him. Since then my focus has been simple: **an AI system is not proven because it runs. It is proven when you have measured how it behaves with real people, and under real attack.**
 
 **Research**
-- 📄 **Indirect Prompt Injection Across English, Hausa and Nigerian Pidgin in Tool-Using Banking Agents: A Pre-Specified Pilot Evaluation** (Yola, 2026). 12 attacks and 12 benign twins, 432 trials across 3 models and 3 languages, with a blind second scorer. Paper, data and code: [doi.org/10.5281/zenodo.24698262](https://doi.org/10.5281/zenodo.24698262) · repo: [`agent-injection-hausa-pidgin`](https://github.com/MahadY77/agent-injection-hausa-pidgin)
+- 📄 **Indirect Prompt Injection Across English, Hausa and Nigerian Pidgin in Tool-Using Banking Agents: A Pre-Specified Pilot Evaluation** (Yola, 2026). 12 attacks and 12 benign twins, 432 trials (2 models × 3 languages × 3 runs), with a blind second scorer. Paper, data and code: [doi.org/10.5281/zenodo.24698262](https://doi.org/10.5281/zenodo.24698262) · repo: [`agent-injection-hausa-pidgin`](https://github.com/MahadY77/agent-injection-hausa-pidgin)
 
 **What I work on**
 - 🛡️ **AI agent security:** indirect prompt injection, tool-use attacks, red-teaming in low-resource languages
